@@ -3,4 +3,4 @@
 "22 + 3"
 22+3
 "Should I learn It?"
-"Download it then load it into a R runner"
+"Download it then load it into a R runner."
